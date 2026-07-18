@@ -1,0 +1,91 @@
+Apoorva Ajay Vaidya
++91-9820785926
+https://leetcode.com/u/apoorva108/
+B.Tech apoorvavaidya2006@gmail.com
+Mechanical Engineering GitHub
+Indian Institute Of Technology, linkedin.com/in/apoorva-vaidya-1bb99524a
+Indore
+Education
+Degree/Certificate Institute/Board CGPA/Percentage Year
+B.Tech. Major Indian Institute of Technology Indore 6.97 2021-2025
+Senior Secondary HSC Board 89.33% 2021
+Secondary SSC Board 92.8% 2019
+Experience
+• ANAROCK technologies Sep 2025 - present
+Software developer Intern
+– Frontend Developer with experience in HTML, CSS, JavaScript, and React, contributing to bug fixes and devel-
+opment of user-focused features.
+– Implemented the frontend for a campaign creation tool that enables users to create campaigns and target specific
+lead ID lists efficiently.
+– Enhanced a user-friendly lead transfer interface supporting both individual and bulk transfers based on mandates
+and project requirements.
+– Built an internal QuickSight access management panel to handle granting, revoking, tagging, and replicating user
+access.
+– Provided guidance to QA automation teams on Playwright automation, ensuring tests remain up to date and
+maintain reliable coverage.
+• Snovel July 2025 - Sep 2025
+Prompt engineering contributor
+– Prompt engineering to get fraud detection patterns in stock market from SEBI reports using Notebook LM.
+– Deriving mindmaps using streamlit in python to display the relations found visually.
+• TCS Research and Inovation May 2024 - Jul. 2024
+Research Intern Pune certificate
+Internship Project - Application of multi-modal large language models to enterprise QA, Mentor- Dr Sagar Sunkle
+– Aim: To incorporate image and table data in question answering over documents along with text data using
+langchains, LLM models.
+– The project included extracting tables and images from documents and analysing them using langchain and LLM
+models to perform question answering.
+– The approach was broken down into three steps: identifying the page numbers containing images and tables from
+the documents using inbuilt Python libraries like Camelot-py and PyMuPdf, identifying the table or the image
+itself from the Pdf page as an image using LLM models like GPT- 3.5 turbo, GPT-4 vision and GPT-4 omni and
+analysing it to extract information using LLM models like GPT- 3.5 turbo, GPT-4 vision and GPT-4 omni.
+Projects
+• Academic Project- Machine Learning in Piezoelectric field June.2024-Dec. 2024
+Prof. Styanarayan Patel, IIT Indore
+– Aim: ReducingmanualeffortbypredictingthepiezoelectricpropertiesofamaterialbytrainingvariousMLmodels
+– Myprojectinvolvedcollectingdatasetsconsistingofmagpie,structural,oxidationstateandelectromagneticproper
+tiesofvariouscompoundsandtraining9MLmodels(randomforest,SVM,GBR,XGBoost,CatBoost,LightGBM,
+KNR, GPR and ENR) on the dataset.
+• Car Purchasing Price Prediction Jul. 2023 - Jul. 2023
+Technical Project Github
+– Aim: To predict the price range, a customer would prefer to buy a car.
+– Highlights: Split the dataset using the train_test_split from sklearn. Sequential model from Keras lib, relu
+activation for hidden layers, linear activation for the output layer and the Adam optimiser.
+– Input to the model: Customer’s age, gender, annual salary, credit card debt, net worth
+– Output of the model: Prediction of car price the customer would prefer. The validation loss was 0.0029.
+• House Value Prediction Jul. 2022 - Jul. 2022
+Technical Project Github
+– Aim: To predict the price of a house (in California) based on certain input data.
+– Highlights: Data Analysis, Pandas Lib, Trained the Linear Regression model.
+– InputtotheModel: The1990U.S.Census. (Medianincome,age-rooms-bedroomsofhouse,andtheno. ofpeople)
+– Output of the Model: Accuracy 60%
+• Image Classification using CIFAR-10 Jul. 2023 - Jul. 2023
+Technical Project Github
+– Aim: To train ML model for Object Recognition.
+– Highlights: Sequential model, input for the first hidden layer consisted of two sequential models, two convolution
+layers with relu, down-sampling, drop out, flattening 2D images into pixels.Final layer used softmax.
+– Input to the model: An image of an aeroplane, an automobile, various animals, a ship or a truck.
+– Output of the model: An integer from zero to nine indicating the image’s label. Accuracy 54%.
+• Extra Curricular Project - Community Work Oct. 2022
+Murbad, Thane District Maharashtra
+– Visited a site in Murbad taluka, thane district, where a community solar water pump was not working.
+– Participated by observing and knowing the system. It helped in getting the feel of rural issues. Understood the
+components of the solar pumping system, namely solar panels, DC to AC controller, and submersible pump
+– Ref. Malati Vaidya Smriti Trust Thane, Dr. D. G. Mahajan, dgmahajan@gmail.com 9819022799
+Technical Skills
+• Extensive coding hands-on experience:LeetCode-241 problems-python, dsa, sql
+•
+Programming:Python, C++, SQL, JavaScript, HTML
+• Skills, Libraries and Technologies:Data Structures and Algorithms, Pandas, Numpy, Matplotlib, Scikit-learn,
+Keras, OpenAI, Langchain, Prompt Engineering, React, Playwright automation
+Key courses taken
+• Machine Learning course in the eight semester focusing on supervised machine learning.:
+• Machine Learning:Machine Learning A-Z™: AI, Python & R [2023] Udemy Certificate
+•
+C++:Beginning C++ Programming - From Beginner to Beyond Udemy Certificate
+•
+Python:The Complete Python Bootcamp From Zero to Hero in Python Udemy Certificate
+•
+SQL:The Complete SQL Bootcamp: Go from Zero to Hero Udemy Certificate
+Achievements
+• Grade AA in Computer Programming Lab and Engineering Graphics, 2022
+• Qualified Gate DA 2024 with gate score 555, rank 1331, 2024

@@ -1,0 +1,46 @@
+{
+  "education": {
+    "tenth_score": {
+      "keywords": ["SSC", "Secondary", "10th"],
+      "value_type": "percentage"
+    },
+    "twelth_score": {
+      "keywords": ["HSC", "Senior secondary", "12th", "XII"],
+      "value_type": "percentage"
+    },
+    "graduation_score": {
+      "keywords": ["B.Tech", "Bachelor"],
+      "value_type": "cpa"
+    }
+  },
+  "experience": {
+    "section": "Experience",
+    "format": "heading_list",
+    "entry_separator": "•",
+    "internal_seperator": "date"
+  },
+  "projects": {
+    "section": "Projects",
+    "format": "heading_list",
+    "entry_separator": "•",
+    "internal_seperator": "date"
+  },
+  "skills": {
+    "section": "Technical skills",
+    "format": "key_value_pair",
+    "entry_separator": "•",
+    "internal_separator": ":"
+  },
+  "courses": {
+    "section": "Key courses taken",
+    "format": "key_value_pair",
+    "entry_separator": "•",
+    "internal_separator": ":"
+  },
+  "achievements": {
+    "section": "Achievements",
+    "format": "list",
+    "entry_separator": "•",
+    "internal_seperator": "date"
+  }
+}
